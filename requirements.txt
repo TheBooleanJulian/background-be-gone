@@ -1,6 +1,6 @@
-python-telegram-bot>=21.4
-rembg[cpu]>=2.0.62
-Pillow>=10.4.0
-fastapi>=0.115
-uvicorn[standard]>=0.30
-python-multipart>=0.0.9
+python-telegram-bot==22.8
+rembg[cpu]==2.0.89
+Pillow==13.0.0
+fastapi==0.165.2
+uvicorn[standard]==0.55.0
+python-multipart==0.0.34
