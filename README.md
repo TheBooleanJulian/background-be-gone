@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="Background Begone: Image background remover as a Telegram bot and a web app, sharing one rembg cutout core" width="100%"></p>
+
 # Background Begone: web app + Telegram bot
 
 One shared cutout core (`bgremove/core.py`, powered by `rembg`/ONNX) with two front ends:
@@ -61,3 +63,19 @@ limiting, since each request costs CPU.
 - `MAX_DIM` caps the longest side before inference (default 2048).
 - Multiple subjects are kept automatically; everything detected as foreground survives.
 - Telegram bots can only download files up to 20MB; the bot says so rather than failing silently.
+
+## Stack
+
+- Python, `rembg` (ONNX, CPU) for the cutout, Pillow
+- Telegram bot: `python-telegram-bot` (polling)
+- Web app and Mini App: FastAPI + Uvicorn serving one `static/index.html`
+- Tests: pytest
+
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
+## License
+
+This project is dual licensed.
+
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
