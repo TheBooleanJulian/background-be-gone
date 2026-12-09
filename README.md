@@ -47,7 +47,7 @@ The suite stubs the ONNX model, so it needs no model download and runs fast in C
 ## Hosting note
 
 `rembg` needs Python + onnxruntime and a few hundred MB of RAM, so this **cannot run on Cloudflare
-Workers/Pages**. Run it on your own machine (the default since Zeabur closed on 2026-12-31: `python main.py`),
+Workers/Pages**. Run it on your own machine (the default, as Zeabur closes on 2026-12-31: `python main.py`),
 or on a small VPS, Fly.io, Railway, or any Docker host:
 
 ```bash
