@@ -14,6 +14,10 @@ Both call the same `core.remove_background`, so results are identical. A process
 This repo replaces [transparent-bg](https://github.com/TheBooleanJulian/transparent-bg) (retired 2026-12-10): its photo and
 image-file handling, alpha-preserving `send_document` replies and `REMBG_MODEL` switch all live here.
 
+## Screenshots
+
+![Page with the image drop area and preview colours](docs/screenshots/home.png)
+
 ## Run
 
 ```bash
