@@ -4,6 +4,11 @@
 
 One shared cutout core (`bgremove/core.py`, powered by `rembg`/ONNX) with two front ends:
 
+<!-- tbj:badges:start · managed by thebooleanjulian-brand — edits inside are overwritten -->
+[![License](https://img.shields.io/badge/license-AGPLv3%20%2F%20Commercial-00E5FF)](LICENSE)
+[![thebooleanjulian.dev](https://img.shields.io/badge/by-thebooleanjulian.dev-05060D)](https://thebooleanjulian.dev)
+<!-- tbj:badges:end -->
+
 - **Telegram bot** (polling): send, forward, or upload-as-file any image and get a transparent PNG back.
 - **Web app** (FastAPI + one `static/index.html`): drag/drop, paste, or pick multiple images, preview on
   different backdrops, download each as PNG. Also usable as a Telegram Mini App.
@@ -87,3 +92,11 @@ This project is dual licensed.
 - **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
 - **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
 <!-- tbj:license:end -->
+
+<!-- tbj:footer:start · managed by thebooleanjulian-brand — edits inside are overwritten -->
+---
+
+<div align="center">
+<sub>Built by <a href="https://github.com/TheBooleanJulian">@TheBooleanJulian</a> · <a href="https://thebooleanjulian.dev">thebooleanjulian.dev</a></sub>
+</div>
+<!-- tbj:footer:end -->
